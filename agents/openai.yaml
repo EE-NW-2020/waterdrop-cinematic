@@ -1,0 +1,4 @@
+interface:
+  display_name: "Waterdrop Cinematic Director"
+  short_description: "制作微观至宏观的一镜到底科幻电影与 Blender 工程"
+  default_prompt: "Use $waterdrop-cinematic to produce the complete 5-minute-plus cinematic Blender film, with multilingual narration and subtitles."
